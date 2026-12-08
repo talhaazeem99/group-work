@@ -1,0 +1,54 @@
+
+.top {
+    background: #172722;
+    color: #ddd5c6;
+    padding: 8px 0;
+    font-size: 12px;
+}
+
+.nav {
+    background: #20352f;
+    padding: 13px 0;
+}
+
+.brand {
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand b {
+    color: #c7a66a;
+}
+
+.brand small {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #d4d4cb;
+}
+
+.brand i {
+    color: #c7a66a;
+    margin-right: 8px;
+}
+
+.navbar .nav-link {
+    color: white !important;
+    font-size: 13px;
+    padding: 10px 12px !important;
+    border-radius: 20px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #c7a66a !important;
+    background: #ffffff17;
+}
+
+@media(max-width: 767px) {
+    .navbar-nav {
+        padding-top: 12px;
+    }
+}
