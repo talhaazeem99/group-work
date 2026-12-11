@@ -69,7 +69,8 @@
 
         /* Contact Banner */
         .contact-banner {
-            background: #f2f5f9;
+            margin-top: 20px;
+            background: #95a197;
             padding: 35px 20px;
             text-align: center;
         }
@@ -137,6 +138,7 @@
             background: #fff;
             border-radius: 10px;
             box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            background-image: url();
         }
 
         .contact-box-form h2 {
