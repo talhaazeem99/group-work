@@ -132,16 +132,18 @@
 
         /* Contact Form */
         .contact-box-form {
+         
             max-width: 800px;
             margin: 40px auto;
             padding: 30px;
             background: #fff;
             border-radius: 10px;
             box-shadow: 0 2px 15px rgba(0,0,0,0.1);
-            background-image: url();
+            background-image: url(../pic/contact\ foam\ bg\ img.png);
         }
 
         .contact-box-form h2 {
+            
             text-align: center;
             color: #172b4d;
             margin-bottom: 25px;
