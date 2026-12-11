@@ -1,108 +1,214 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BidSpirit Navbar</title>
+
+    <title>BidSpirit - Contact Us</title>
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
-    <style>
-               body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-        }
 
-      
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assests/css/style_updated.css">
 
-        .navbar {
-            background-color: #20352f;
-            padding: 15px;
-        }
-
-        .navbar-brand {
-            color: white !important;
-            font-size: 25px;
-            font-weight: bold;
-        }
-
-        .navbar-brand span {
-            color: #c7a66a;
-        }
-
-        .navbar-nav .nav-link {
-            color: white !important;
-            font-size: 13px;
-            margin: 3px;
-            border-radius: 20px;
-            transition: 0.3s;
-        }
-         .navbar-nav .nav-link:hover {
-          background-color: transparent;
-          color: #c7a669 !important;
-          text-decoration: underline;
-          text-underline-offset: 8px;
-          text-decoration-thickness: 2px;
-}
-
-      
+    
     </style>
+
 </head>
 
 <body>
 
-   
-
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-xl navbar-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+
         <div class="container">
 
             <a class="navbar-brand" href="index.html">
-                <i class="bi bi-hammer"></i>
+                <i class="fa-solid fa-gavel"></i>
                 Bid<span>Spirit</span>
             </a>
 
-            <button class="navbar-toggler" type="button"
+            <button class="navbar-toggler"
+                type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#navbarMenu">
 
                 <span class="navbar-toggler-icon"></span>
+
             </button>
 
             <div class="collapse navbar-collapse" id="navbarMenu">
 
-               
-<ul class="navbar-nav mx-auto justify-content-center">
+                <ul class="navbar-nav mx-auto">
 
-    <li class="nav-item">
-        <a class="nav-link" href="index.html ">Home</a>
-    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
 
-    <li class="nav-item">
-        <a class="nav-link" href="about.html">About Us</a>
-    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
 
-    <li class="nav-item">
-        <a class="nav-link" href="gallery.html">Gallery</a>
-    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
 
-    <li class="nav-item">
-        <a class="nav-link" href="contact.html">Contact Us</a>
-    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact Us</a>
+                    </li>
 
-    <li class="nav-item">
-        <a class="nav-link" href="feedback.html">Feedback</a>
-    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="feedback.html">Feedback</a>
+                    </li>
 
-</ul>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
 
 
-    <!-- Bootstrap JavaScript -->
+    <!-- Contact Banner -->
+    <section class="contact-banner">
+
+        <h3>CONTACT US</h3>
+
+        <p>Home / Contact Us</p>
+
+    </section>
+
+
+    <!-- Contact Information -->
+    <section class="contact-section">
+
+        <div class="contact-box">
+
+            <div class="icon">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <h5>Address</h5>
+
+            <p>
+                No: 58 A, East Madison Street,
+                Baltimore, MD, USA 4508
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="icon">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <h5>EMAIL</h5>
+
+            <p>email:contact@example.com</p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="icon">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <h5>PHONE</h5>
+
+            <p>call:+9215638292929</p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="icon">
+                <i class="fa-regular fa-clock"></i>
+            </div>
+
+            <h5>TIMING</h5>
+
+            <p>available at 10am-8pm</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Google Map -->
+    <section class="map-section">
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.2712510882643!2d67.1208330752954!3d24.820395746859752!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33ba09c24ad91%3A0x23320c2fdcb48428!2sAptech%20Learning%20Korangi!5e0!3m2!1sen!2s!4v1793778023163!5m2!1sen!2s"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+    </section>
+
+
+    <!-- Contact Form -->
+    <div class="container">
+
+        <div class="contact-box-form">
+
+            <h2>Contact Us</h2>
+
+            <form>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter Name"
+                    required>
+
+                <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Enter Email"
+                    required>
+
+                <input
+                    type="tel"
+                    class="form-control"
+                    placeholder="+92XX XXXXXXX"
+                    required>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter Subject"
+                    required>
+
+                <textarea
+                    class="form-control"
+                    rows="4"
+                    placeholder="Enter Message"
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
