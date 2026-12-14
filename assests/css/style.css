@@ -226,6 +226,42 @@
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
+        /* feedback-form */
+        .feedback-form {
+         
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            background-image: url();
+        }
+
+        .feedback-form h2 {
+            
+            text-align: center;
+            color: #172b4d;
+            margin-bottom: 25px;
+        }
+
+        .feedback-form .form-control {
+            margin-bottom: 15px;
+            padding: 12px;
+        }
+
+        .feedback-form button {
+            background: #c7a669 ;
+            border: none;
+            color: black;
+            padding: 10px 30px;
+        }
+
+        .feedback-form button:hover {
+            background: #c7a669;
+        }
+
+
 
 
     
