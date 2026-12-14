@@ -341,6 +341,39 @@
     }
 }
 
+    .card {
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .card-img-top {
+        width: 100%;
+        display: block;
+        object-fit: cover;
+    }
+
+    .card-body {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card-body .btn {
+        margin-top: auto;
+    }
+
+    @media (max-width: 575.98px) {
+        .feedback-banner {
+            padding-left: 15px;
+            padding-right: 15px;
+            text-align: center;
+        }
+
+        .card-img-top {
+            height: 220px !important;
+        }
+    }
+
 
 
 
