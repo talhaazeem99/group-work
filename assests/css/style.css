@@ -172,7 +172,6 @@
 
         /* Responsive Design */
         @media (max-width: 768px) {
-
             .contact-section {
                 grid-template-columns: repeat(2, 1fr);
                 padding: 30px 5%;
