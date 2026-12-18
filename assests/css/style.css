@@ -371,10 +371,31 @@
             height: 220px !important;
         }
     }
+/* site page */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding: 30px;
+}
 
- 
+.card {
+    display: block;
+    padding: 25px;
+    min-height: 120px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-decoration: none;
+    background: white;
+}
 
+.card h2 {
+    color: #2864b4;
+    font-size: 23px;
+    margin: 0 0 10px;
+}
 
-
-
-    
+.card p {
+    color: gray;
+    margin: 0;
+}
