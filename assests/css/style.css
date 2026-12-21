@@ -372,14 +372,14 @@
         }
     }
 /* site page */
-.card-container {
+.site-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 16px;
     padding: 30px;
 }
 
-.card {
+.site {
     display: block;
     padding: 25px;
     min-height: 120px;
@@ -389,13 +389,13 @@
     background: white;
 }
 
-.card h2 {
+.site h2 {
     color: #2864b4;
     font-size: 23px;
     margin: 0 0 10px;
 }
 
-.card p {
+.site p {
     color: gray;
     margin: 0;
 }
