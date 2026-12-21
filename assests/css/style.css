@@ -399,3 +399,16 @@
     color: gray;
     margin: 0;
 }
+ /* Responsive Design */ 
+         @media (max-width: 768px) {
+            .feedback-banner {
+                grid-template-columns: repeat(2, 1fr);
+                padding: 30px 5%;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .site-container {
+                grid-template-columns: 1fr;
+            }}
