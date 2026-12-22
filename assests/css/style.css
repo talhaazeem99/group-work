@@ -335,7 +335,7 @@
 
     .purpose-content {
         max-width: 100%;
-        padding: 15px 5px;
+    
     }
 }
 
@@ -359,7 +359,12 @@
     .card-body .btn {
         margin-top: auto;
     }
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border-color: #b49a70;
 
+}
     @media (max-width: 575.98px) {
         .feedback-banner {
             padding-left: 15px;
@@ -389,15 +394,21 @@
     background: white;
 }
 
-.site h2 {
+.site h2{
     color: #2864b4;
     font-size: 23px;
     margin: 0 0 10px;
 }
 
-.site p {
+.site p{
     color: gray;
     margin: 0;
+   
+}
+.site:hover{
+      transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border-color: #b49a70;
 }
  /* Responsive Design */ 
          @media (max-width: 768px) {
@@ -412,3 +423,129 @@
             .site-container {
                 grid-template-columns: 1fr;
             }}
+
+.sponsored-section {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+    
+}
+
+.sponsored-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 46%;
+    min-height: 165px;
+    padding: 24px;
+    background-color: white;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.sponsored-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border-color: #b49a70;
+}
+
+.sponsored-card img {
+    width: 120px;
+    height: 115px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.sponsored-card:hover img {
+    transform: scale(1.04);
+}
+
+.sponsored-content span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a18b65;
+    font-weight: bold;
+}
+.view-btn {
+    display: block;
+    margin-left: 330px;
+    margin-top: 10px;
+}
+.sponsored-content h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #222;
+    margin: 7px 0;
+}
+
+.sponsored-content p {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+   
+}
+
+
+/* Laptop Responsive */
+
+.sponsored-section {
+    width: 100%;
+    padding: 40px 5%;
+}
+
+
+
+.sponsored-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.view-btn {
+    display: block;
+    margin-left: auto;
+    margin-top: 10px;
+}
+
+/* Tablet and Mobile */
+
+@media (max-width: 768px) {
+    .sponsored-card {
+        width: 100%;
+    }
+
+    .sponsored-section {
+        padding: 25px 4%;
+    }
+}
+
+@media (max-width: 450px) {
+    .sponsored-card {
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .sponsored-card img {
+        width: 90px;
+        height: 95px;
+        object-fit: cover;
+    }
+
+    .sponsored-content h2 {
+        font-size: 18px;
+    }
+
+    .sponsored-content p {
+        font-size: 12px;
+    }
+}
+/* Remove Horizontal Scrolling */
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
