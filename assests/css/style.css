@@ -549,3 +549,132 @@ html, body {
     overflow-x: hidden;
     max-width: 100%;
 }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 55px 8.7%;
+
+    background:
+        linear-gradient(rgba(8, 27, 22, 0.75),
+                        rgba(8, 27, 22, 0.75)),
+        url("../pic/gallery\ 1.avif");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.subtitle {
+    color: #c9a96a;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 76px;
+    line-height: 1.05;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #c9a96a;
+    font-style: italic;
+}
+
+.description {
+    max-width: 490px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+#welcomeForm {
+    display: flex;
+    gap: 8px;
+    max-width: 425px;
+}
+
+#welcomeForm input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#welcomeForm button {
+    background: #c9a96a;
+    color: #17231d;
+    border: none;
+    border-radius: 6px;
+    padding: 0 18px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#welcomeForm button:hover {
+    background: #dfbf7c;
+}
+
+#welcomeMessage {
+    color: #f4c21b;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    min-height: 24px;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 9px 23px;
+    border: 1px solid white;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+.explore-btn:hover {
+    background: white;
+    color: #14251e;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .hero {
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    #welcomeForm {
+        flex-direction: column;
+    }
+
+    #welcomeForm button {
+        height: 45px;
+    }
+}
