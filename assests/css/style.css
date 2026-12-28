@@ -4,7 +4,13 @@
             margin: 0;
             font-family: Arial, sans-serif;
         }
-
+.nav-logo {
+     width: 100px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+  
+}
       
 
         .navbar {
@@ -544,7 +550,7 @@
         font-size: 12px;
     }
 }
-/* Remove Horizontal Scrolling */
+/* home page css */
 html, body {
     overflow-x: hidden;
     max-width: 100%;
@@ -647,14 +653,14 @@ html, body {
     display: inline-block;
     margin-top: 14px;
     padding: 9px 23px;
-    border: 1px solid white;
+    border: 1px solid rgba(17, 17, 17, 0.979);
     border-radius: 30px;
     color: white;
     text-decoration: none;
 }
 
 .explore-btn:hover {
-    background: white;
+    background:#c8a45d;
     color: #14251e;
 }
 
@@ -678,3 +684,205 @@ html, body {
         height: 45px;
     }
 }
+.eyebrow {
+    color: #a88b56;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #171b24;
+}
+
+h2 em {
+    color: #c8a45d;
+    font-style: italic;
+}
+.page-btn{
+    background: #c8a45d;
+    color: #171b24;
+    display: inline-block;
+    width: 134px;
+    height: 38px;
+    line-height: 38px;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+    margin-left: -120px;
+  
+}
+
+.page-btn:hover {
+    background: #171b24;
+    color: white;
+}
+.popular-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 40px;
+}
+
+/* UPCOMING AUCTIONS SECTION */
+
+.auction-section {
+    background: #f5f2e9;
+    min-height: 415px;
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+}
+
+/* LEFT SIDE TEXT */
+
+.auction-eyebrow {
+    display: block;
+    color: #a88b56;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.auction-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    line-height: 1.15;
+    color: #171b24;
+    margin-bottom: 12px;
+}
+
+.auction-title em {
+    color: #c8a45d;
+    font-style: italic;
+}
+
+.auction-description {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+
+.auction-btn {
+    display: inline-block;
+    background: #c8a45d;
+    color: #171b24;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    width: 178px;
+    height: 38px;
+    line-height: 38px;
+    text-align: center;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.auction-btn:hover {
+  
+    color: white;
+}
+
+/* RIGHT SIDE IMAGE */
+
+.auction-image {
+    width: 100%;
+    height: 291px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 991px) {
+
+    .auction-section {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .auction-image {
+        margin-top: 30px;
+        height: 270px;
+    }
+
+}
+
+@media(max-width: 576px) {
+
+    .auction-title {
+        font-size: 29px;
+    }
+
+    .auction-image {
+        height: 220px;
+    }
+
+}
+/* final working */
+
+    /* footer */
+
+.site-footer {
+    background-color: #142820;
+    width: 100%;
+    padding: 28px 0;
+    color: #d8d8d8;
+    margin-top: 40px;
+    
+}
+
+.footer-container {
+    max-width: 1120px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-container p {
+    margin: 0px;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 18px;
+}
+
+.footer-links a {
+    color: #d8cba9;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
